@@ -17,15 +17,12 @@
     }
     
     .logo {
-        /* font-size: 24px;
-        font-weight: bold;
-        width: 10px; */
-        background-image: url('imagens/logo.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
-    width: 300px; 
-    height: 100px; 
+        background-image: url('/FinalProject/trabalho_facul/imagens/icones/logo.png');
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 300px;
+        height: 100px;
     }
     
     .search-bar {
@@ -66,7 +63,7 @@
     .cart {
         /* background-color: white; */
         color: black;
-        background-image: url('imagens/bolsa.png');
+        background-image: url('/FinalProject/trabalho_facul/imagens/icones/bolsa.png');
         background-size: contain;
         background-repeat: no-repeat;
         background-position: center;
